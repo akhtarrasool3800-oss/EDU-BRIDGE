@@ -1,0 +1,19 @@
+{
+  "font_size": "Medium",
+  "font_family": "Arial",
+  "bg_color": "#1a1a2e",
+  "text_color": "#e0e0e0",
+  "heading_color": "#00d4ff",
+  "sidebar_color": "#16213e",
+  "sidebar_text_color": "#f9fafb",
+  "dropdown_bg_color": "#1f2937",
+  "dropdown_text_color": "#f9fafb",
+  "dropdown_radius": 8,
+  "heading_font_size": 34,
+  "subheading_font_size": 24,
+  "form_font_size": 16,
+  "report_font_size": 16,
+  "button_bg_color": "#374151",
+  "button_text_color": "#f9fafb",
+  "button_hover_color": "#4b5563"
+}
